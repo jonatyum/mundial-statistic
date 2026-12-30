@@ -1,6 +1,6 @@
 # Mundial 2026 — Pronóstico partido a partido
 
-Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones · ensamble w(elo)=0.50
+Generado: 2026-12-30 03:22 UTC · modelo `0.2.0+3cdd9d8` · 100,000 simulaciones · ensamble w(elo)=0.50
 
 ## Fase de grupos (72 partidos)
 
@@ -10,7 +10,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 |---|---|---|---|---|---|---|---|---|
 | 2026-06-30 | **México** vs **Ecuador** (2-0) | 42% | 30% | 28% | 1.06 - 0.81 | 1-0 (17%), 0-0 (15%), 1-1 (13%) | 29% | 36% |
 | 2026-07-05 | **México** vs **Inglaterra** (2-3) | 22% | 25% | 53% | 1.12 - 1.72 | 1-1 (12%), 1-2 (11%), 0-1 (10%) | 54% | 57% |
-| 2026-06-28 | **Sudáfrica** vs **Canadá** (0-1) | 23% | 28% | 48% | 0.83 - 1.27 | 0-1 (16%), 1-1 (13%), 0-0 (12%) | 35% | 41% |
+| 2026-06-28 | **Sudáfrica** vs **Canadá** (0-1) | 24% | 28% | 48% | 0.83 - 1.27 | 0-1 (16%), 1-1 (13%), 0-0 (12%) | 35% | 41% |
 | 2026-06-11 19:00 | **México** vs **Sudáfrica** (2-0) | 60% | 24% | 16% | 1.70 - 0.83 | 1-0 (14%), 2-0 (12%), 1-1 (11%) | 47% | 48% |
 | 2026-06-11 02:00 | **Corea del Sur** vs **República Checa** (2-1) | 49% | 27% | 25% | 1.53 - 1.02 | 1-1 (13%), 1-0 (11%), 2-1 (9%) | 47% | 51% |
 | 2026-06-18 16:00 | **República Checa** vs **Sudáfrica** (1-1) | 32% | 29% | 40% | 1.06 - 1.26 | 1-1 (13%), 0-1 (11%), 1-0 (11%) | 41% | 47% |
@@ -50,7 +50,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 
 | Fecha (UTC) | Partido | 1 | X | 2 | Goles esperados | Marcadores probables | +2.5 | Ambos anotan |
 |---|---|---|---|---|---|---|---|---|
-| 2026-06-29 | **Brasil** vs **Japón** (2-1) | 43% | 27% | 30% | 1.55 - 1.29 | 1-1 (13%), 2-1 (9%), 1-0 (9%) | 54% | 58% |
+| 2026-06-29 | **Brasil** vs **Japón** (2-1) | 43% | 27% | 31% | 1.55 - 1.29 | 1-1 (13%), 2-1 (9%), 1-0 (9%) | 54% | 58% |
 | 2026-07-05 | **Brasil** vs **Noruega** (1-2) | 46% | 25% | 29% | 1.96 - 1.52 | 1-1 (11%), 2-1 (8%), 2-2 (8%) | 67% | 68% |
 | 2026-06-13 22:00 | **Brasil** vs **Marruecos** (1-1) | 35% | 28% | 36% | 1.17 - 1.21 | 1-1 (13%), 1-0 (11%), 0-1 (10%) | 42% | 49% |
 | 2026-06-13 01:00 | **Haití** vs **Escocia** (0-1) | 31% | 27% | 42% | 1.31 - 1.48 | 1-1 (13%), 1-2 (10%), 0-1 (9%) | 53% | 57% |
@@ -99,7 +99,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 | 2026-06-20 20:00 | **Alemania** vs **Costa de Marfil** (2-1) | 50% | 27% | 23% | 1.42 - 0.92 | 1-0 (14%), 1-1 (13%), 2-1 (10%) | 42% | 46% |
 | 2026-06-20 00:00 | **Ecuador** vs **Curazao** (0-0) | 59% | 26% | 15% | 1.43 - 0.62 | 1-0 (20%), 2-0 (14%), 0-0 (12%) | 34% | 36% |
 | 2026-06-25 20:00 | **Ecuador** vs **Alemania** (2-1) | 26% | 30% | 44% | 0.79 - 1.11 | 0-1 (17%), 0-0 (15%), 1-1 (13%) | 30% | 36% |
-| 2026-06-25 20:00 | **Curazao** vs **Costa de Marfil** (0-2) | 18% | 25% | 57% | 0.83 - 1.68 | 0-1 (13%), 1-1 (12%), 0-2 (11%) | 46% | 46% |
+| 2026-06-25 20:00 | **Curazao** vs **Costa de Marfil** (0-2) | 18% | 25% | 57% | 0.83 - 1.68 | 0-1 (13%), 1-1 (12%), 0-2 (11%) | 46% | 47% |
 
 | Posición esperada | Pts esp. | P(1º) | P(2º) | P(3º clasifica) | P(avanza) |
 |---|---|---|---|---|---|
@@ -133,7 +133,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 |---|---|---|---|---|---|---|---|---|
 | 2026-07-01 | **Bélgica** vs **Senegal** (3-2) | 50% | 26% | 25% | 1.68 - 1.19 | 1-1 (12%), 2-1 (11%), 1-0 (10%) | 55% | 58% |
 | 2026-06-15 19:00 | **Bélgica** vs **Egipto** (1-1) | 53% | 27% | 21% | 1.44 - 0.87 | 1-0 (16%), 1-1 (12%), 2-0 (10%) | 41% | 45% |
-| 2026-06-15 01:00 | **Irán** vs **Nueva Zelanda** (2-2) | 51% | 26% | 24% | 1.66 - 1.11 | 1-1 (12%), 1-0 (10%), 2-1 (10%) | 52% | 55% |
+| 2026-06-15 01:00 | **Irán** vs **Nueva Zelanda** (2-2) | 51% | 26% | 24% | 1.66 - 1.11 | 1-1 (12%), 1-0 (10%), 2-1 (10%) | 52% | 56% |
 | 2026-06-21 19:00 | **Bélgica** vs **Irán** (0-0) | 51% | 26% | 22% | 1.58 - 1.01 | 1-1 (12%), 1-0 (12%), 2-1 (10%) | 48% | 51% |
 | 2026-06-21 01:00 | **Nueva Zelanda** vs **Egipto** (1-3) | 25% | 27% | 48% | 1.00 - 1.47 | 1-1 (13%), 0-1 (12%), 1-2 (9%) | 45% | 49% |
 | 2026-06-26 03:00 | **Nueva Zelanda** vs **Bélgica** (1-5) | 13% | 21% | 66% | 1.02 - 2.22 | 1-2 (11%), 0-2 (10%), 1-1 (9%) | 63% | 59% |
@@ -218,7 +218,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 | 2026-07-02 | **Portugal** vs **Croacia** (2-1) | 53% | 25% | 22% | 1.90 - 1.15 | 1-1 (11%), 2-1 (9%), 2-0 (8%) | 59% | 59% |
 | 2026-07-03 | **Colombia** vs **Ghana** (1-0) | 68% | 22% | 10% | 1.65 - 0.52 | 1-0 (21%), 2-0 (16%), 0-0 (10%) | 37% | 34% |
 | 2026-07-06 | **Portugal** vs **España** (0-1) | 19% | 25% | 56% | 0.98 - 1.71 | 0-1 (12%), 1-1 (12%), 1-2 (11%) | 50% | 52% |
-| 2026-06-17 17:00 | **Portugal** vs **RD Congo** (1-1) | 57% | 26% | 17% | 1.53 - 0.78 | 1-0 (16%), 1-1 (12%), 2-0 (12%) | 41% | 44% |
+| 2026-06-17 17:00 | **Portugal** vs **RD Congo** (1-1) | 57% | 26% | 17% | 1.53 - 0.79 | 1-0 (16%), 1-1 (12%), 2-0 (12%) | 41% | 44% |
 | 2026-06-17 02:00 | **Uzbekistán** vs **Colombia** (1-3) | 15% | 24% | 61% | 0.73 - 1.66 | 0-1 (16%), 0-2 (13%), 1-1 (11%) | 43% | 43% |
 | 2026-06-23 17:00 | **Portugal** vs **Uzbekistán** (5-0) | 63% | 22% | 15% | 2.02 - 0.95 | 2-1 (11%), 2-0 (11%), 1-1 (10%) | 57% | 55% |
 | 2026-06-23 02:00 | **Colombia** vs **RD Congo** (1-0) | 56% | 28% | 17% | 1.27 - 0.60 | 1-0 (22%), 0-0 (14%), 2-0 (13%) | 29% | 33% |
@@ -265,7 +265,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 | 77 | 2026-06-30 | **Francia** vs **Paraguay** | 100% | Francia (67%) | 1.47 - 0.89 | 1-0 (14%) |  |
 | 78 | 2026-06-30 | **Costa de Marfil** vs **Noruega** | 100% | Noruega (60%) | 1.14 - 1.45 | 1-1 (13%) |  |
 | 79 | 2026-06-30 | **México** vs **Ecuador** | 100% | Ecuador (50%) | 0.81 - 0.84 | 0-0 (18%) |  |
-| 80 | 2026-07-01 | **Inglaterra** vs **RD Congo** | 100% | Inglaterra (83%) | 1.78 - 0.65 | 1-0 (18%) |  |
+| 80 | 2026-07-01 | **Inglaterra** vs **RD Congo** | 100% | Inglaterra (82%) | 1.78 - 0.65 | 1-0 (18%) |  |
 | 81 | 2026-07-01 | **Estados Unidos** vs **Argelia** | 100% | Estados Unidos (57%) | 1.60 - 1.39 | 1-1 (12%) |  |
 | 82 | 2026-07-01 | **Bélgica** vs **Senegal** | 100% | Bélgica (64%) | 1.68 - 1.19 | 1-1 (12%) |  |
 | 83 | 2026-07-02 | **Portugal** vs **Croacia** | 100% | Portugal (68%) | 1.90 - 1.15 | 1-1 (11%) |  |
@@ -279,10 +279,10 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 
 | Partido | Fecha | Cruce más probable | P(cruce) | Avanza | Goles esperados | Marcador 90' | Alternativas |
 |---|---|---|---|---|---|---|---|
-| 89 | 2026-07-04 | **Alemania** vs **Francia** | 54% | Francia (56%) | 1.32 - 1.52 | 1-1 (13%) | Alemania–Paraguay (26%); Bosnia y Herzegovina–Francia (13%) |
-| 90 | 2026-07-04 | **Canadá** vs **Brasil** | 37% | Brasil (67%) | 1.02 - 1.65 | 1-1 (12%) | Canadá–Países Bajos (28%); Sudáfrica–Brasil (20%) |
+| 89 | 2026-07-04 | **Alemania** vs **Francia** | 54% | Francia (56%) | 1.32 - 1.52 | 1-1 (13%) | Alemania–Paraguay (26%); Bosnia y Herzegovina–Francia (14%) |
+| 90 | 2026-07-04 | **Canadá** vs **Brasil** | 36% | Brasil (67%) | 1.02 - 1.65 | 1-1 (12%) | Canadá–Países Bajos (28%); Sudáfrica–Brasil (21%) |
 | 91 | 2026-07-05 | **Marruecos** vs **Noruega** | 34% | Marruecos (60%) | 1.42 - 1.05 | 1-1 (13%) | Japón–Noruega (26%); Marruecos–Costa de Marfil (23%) |
-| 92 | 2026-07-05 | **Ecuador** vs **Inglaterra** | 42% | Inglaterra (73%) | 0.63 - 1.33 | 0-1 (21%) | México–Inglaterra (41%); Ecuador–RD Congo (9%) |
+| 92 | 2026-07-05 | **Ecuador** vs **Inglaterra** | 42% | Inglaterra (73%) | 0.63 - 1.33 | 0-1 (21%) | México–Inglaterra (41%); México–RD Congo (9%) |
 | 93 | 2026-07-06 | **Portugal** vs **España** | 56% | España (71%) | 0.98 - 1.71 | 0-1 (12%) | Croacia–España (26%); Portugal–Austria (12%) |
 | 94 | 2026-07-06 | **Estados Unidos** vs **Bélgica** | 36% | Bélgica (64%) | 1.25 - 1.82 | 1-1 (12%) | Argelia–Bélgica (28%); Estados Unidos–Senegal (20%) |
 | 95 | 2026-07-07 | **Argentina** vs **Australia** | 48% | Argentina (81%) | 1.84 - 0.67 | 1-0 (15%) | Argentina–Egipto (44%); Cabo Verde–Australia (4%) |
@@ -292,7 +292,7 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 
 | Partido | Fecha | Cruce más probable | P(cruce) | Avanza | Goles esperados | Marcador 90' | Alternativas |
 |---|---|---|---|---|---|---|---|
-| 97 | 2026-07-09 | **Francia** vs **Brasil** | 17% | Francia (52%) | 1.59 - 1.51 | 1-1 (12%) | Alemania–Brasil (16%); Francia–Países Bajos (12%) |
+| 97 | 2026-07-09 | **Francia** vs **Brasil** | 17% | Francia (53%) | 1.59 - 1.51 | 1-1 (12%) | Alemania–Brasil (16%); Francia–Países Bajos (12%) |
 | 98 | 2026-07-10 | **España** vs **Bélgica** | 26% | España (69%) | 1.67 - 1.01 | 1-0 (12%) | España–Estados Unidos (14%); España–Senegal (12%) |
 | 99 | 2026-07-10 | **Marruecos** vs **Inglaterra** | 22% | Inglaterra (61%) | 0.94 - 1.24 | 0-1 (16%) | Noruega–Inglaterra (16%); Japón–Inglaterra (15%) |
 | 100 | 2026-07-11 | **Argentina** vs **Colombia** | 36% | Argentina (68%) | 1.40 - 0.78 | 1-0 (16%) | Argentina–Suiza (30%); Argentina–Suecia (7%) |
@@ -301,29 +301,29 @@ Generado: 2026-12-29 21:46 UTC · modelo `0.2.0+276f2f2` · 100,000 simulaciones
 
 | Partido | Fecha | Cruce más probable | P(cruce) | Avanza | Goles esperados | Marcador 90' | Alternativas |
 |---|---|---|---|---|---|---|---|
-| 101 | 2026-07-14 | **Francia** vs **España** | 12% | España (65%) | 1.07 - 1.60 | 1-1 (12%) | Brasil–España (10%); Alemania–España (10%) |
-| 102 | 2026-07-15 | **Inglaterra** vs **Argentina** | 22% | Argentina (56%) | 1.19 - 1.46 | 1-1 (13%) | Marruecos–Argentina (10%); Inglaterra–Colombia (8%) |
+| 101 | 2026-07-14 | **Francia** vs **España** | 12% | España (65%) | 1.07 - 1.60 | 1-1 (12%) | Alemania–España (10%); Brasil–España (10%) |
+| 102 | 2026-07-15 | **Inglaterra** vs **Argentina** | 22% | Argentina (56%) | 1.19 - 1.46 | 1-1 (13%) | Marruecos–Argentina (9%); Inglaterra–Colombia (8%) |
 
 ### Final
 
 | Partido | Fecha | Cruce más probable | P(cruce) | Avanza | Goles esperados | Marcador 90' | Alternativas |
 |---|---|---|---|---|---|---|---|
-| 104 | 2026-07-19 | **España** vs **Argentina** | 12% | España (51%) | 1.22 - 1.22 | 1-1 (13%) | España–Inglaterra (7%); Francia–Argentina (4%) |
+| 104 | 2026-07-19 | **España** vs **Argentina** | 12% | España (52%) | 1.22 - 1.22 | 1-1 (13%) | España–Inglaterra (7%); Francia–Argentina (4%) |
 
 ## Probabilidad de campeón (referencia)
 
 | Selección | Grupo | Campeón | Final | Semis |
 |---|---|---|---|---|
-| Argentina | J | 22.5% | 35.4% | 53.6% |
-| España | H | 20.4% | 33.1% | 46.5% |
-| Inglaterra | L | 13.0% | 22.6% | 41.2% |
-| Francia | I | 5.8% | 12.3% | 25.1% |
-| Brasil | C | 4.5% | 10.1% | 21.8% |
-| Colombia | K | 4.1% | 9.3% | 19.3% |
-| Bélgica | G | 4.0% | 9.2% | 17.6% |
-| Alemania | E | 3.9% | 9.4% | 21.8% |
-| Marruecos | C | 3.8% | 7.9% | 17.7% |
-| Suiza | B | 3.2% | 7.4% | 15.7% |
+| Argentina | J | 22.6% | 35.7% | 53.6% |
+| España | H | 20.4% | 33.1% | 46.7% |
+| Inglaterra | L | 13.1% | 22.6% | 41.0% |
+| Francia | I | 5.8% | 12.5% | 25.4% |
+| Brasil | C | 4.2% | 9.9% | 21.8% |
+| Colombia | K | 4.2% | 9.4% | 19.4% |
+| Alemania | E | 4.0% | 9.5% | 21.8% |
+| Bélgica | G | 4.0% | 9.3% | 17.6% |
+| Marruecos | C | 3.8% | 8.0% | 17.7% |
+| Suiza | B | 3.2% | 7.2% | 15.5% |
 
 ## Información del modelo
 
