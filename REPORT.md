@@ -1,6 +1,6 @@
 # Mundial 2026 — Pronóstico partido a partido
 
-Generado: 2027-01-01 03:39 UTC · modelo `0.2.0+ff060b2` · 100,000 simulaciones · ensamble w(elo)=0.50
+Generado: 2027-01-01 14:46 UTC · modelo `0.2.0+dc67e36` · 100,000 simulaciones · ensamble w(elo)=0.50
 
 ## Fase de grupos (72 partidos)
 
